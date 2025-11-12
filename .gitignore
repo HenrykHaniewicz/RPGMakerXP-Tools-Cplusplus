@@ -1,0 +1,71 @@
+# Build directories
+bin/
+build/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+rmxp_function_search
+rmxp_display_script
+rmxp_save_script
+rmxp_extract_all_scripts
+rmxp_compile_rxdata
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Dependencies
+*.d
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Data and output directories
+data/*
+saved/
+saved/*
+
+# Backup files
+*.bak
+*.backup
+*_updated.rxdata
+
+# Core dumps
+core
+core.*
+
+# Temporary files
+*.tmp
+*.temp
